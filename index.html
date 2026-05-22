@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>일등폐차 - 전국 당일 출장 무료 견인 최고 시세 보장 | pecha.pics</title>
+  <meta name="description" content="일등폐차는 전국 어디서나 당일 출장으로 무료 견인, 최고 시세를 보장하는 전문 폐차 서비스입니다. 지금 바로 무료 상담 신청하세요." />
+  <meta name="keywords" content="폐차, 일등폐차, 무료견인, 조기폐차, 압류폐차, 상속폐차, 중장비폐차, 당일폐차" />
+  <meta property="og:title" content="일등폐차 - 전국 당일 출장 무료 견인" />
+  <meta property="og:description" content="일등폐차는 전국 어디서나 당일 출장으로 무료 견인, 최고 시세를 보장합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-inner container">
+      <a href="#" class="logo" id="logo-link">
+        <span class="logo-fast">일등</span><span class="logo-pecha">폐차</span>
+      </a>
+      <nav class="nav" id="main-nav">
+        <a href="#home" class="nav-link" id="nav-home">홈</a>
+        <a href="#about" class="nav-link" id="nav-about">회사소개</a>
+        <a href="#services" class="nav-link" id="nav-services">서비스 소개</a>
+        <a href="#faq" class="nav-link" id="nav-faq">FAQ</a>
+      </nav>
+      <a href="tel:07075304701" class="header-phone" id="header-phone-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14z"/></svg>
+        070-7530-4701
+      </a>
+      <button class="hamburger" id="hamburger-btn" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="#home" class="mobile-nav-link" id="m-nav-home">홈</a>
+      <a href="#about" class="mobile-nav-link" id="m-nav-about">회사소개</a>
+      <a href="#services" class="mobile-nav-link" id="m-nav-services">서비스 소개</a>
+      <a href="#faq" class="mobile-nav-link" id="m-nav-faq">FAQ</a>
+      <a href="tel:07075304701" class="mobile-nav-phone" id="m-nav-phone">📞 070-7530-4701</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <div class="hero-badge">✨ 전국 No.1 프리미엄 폐차 서비스 | 일등폐차</div>
+      <h1 class="hero-title">
+        <span class="hero-title-fast">일등</span>폐차
+      </h1>
+      <p class="hero-slogan">당신의 소중한 차량, 마지막까지 정직하고 빠르게 처리합니다.</p>
+      <ul class="hero-features">
+        <li><span class="check">✓</span> 365일 24시간 연중무휴 상담</li>
+        <li><span class="check">✓</span> 전국 당일 무료 견본 & 최고가 매입</li>
+        <li><span class="check">✓</span> 깐깐한 서류 대행 무료 서비스</li>
+        <li><span class="check">✓</span> 합법적 관인 폐차장 직영 운영</li>
+      </ul>
+      <div class="hero-cta-group">
+        <a href="tel:07075304701" class="btn-primary" id="hero-call-btn">📞 전화 상담 (070-7530-4701)</a>
+        <a href="#consult" class="btn-outline" id="hero-consult-btn">실시간 견적 신청</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>EXPLORE</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== QUICK CONSULT BAR ===== -->
+  <section class="consult-bar" id="consult">
+    <div class="consult-bar-inner container">
+      <div class="consult-bar-title">
+        <span class="consult-icon">⚡</span>
+        <div>
+          <span>폐차 견적, 1분 안에 신청하세요!</span>
+          <small>차량번호와 연락처만 입력하시면 전문가가 연락드립니다.</small>
+        </div>
+      </div>
+      <form class="consult-form" id="quick-consult-form" onsubmit="submitConsult(event)">
+        <input type="text" id="car-number-input" class="consult-input" placeholder="차량번호 (예: 12가 3456)" maxlength="10" />
+        <input type="tel" id="phone-input" class="consult-input" placeholder="연락처 (숫자만)" maxlength="11" />
+        <label class="consult-agree" id="consult-agree-label">
+          <input type="checkbox" id="agree-checkbox" />
+          <span>[동의] 개인정보 수집 이용 <button type="button" class="agree-detail-btn" id="privacy-btn" onclick="openPrivacy()">보기</button></span>
+        </label>
+        <button type="submit" class="btn-consult" id="submit-consult-btn">무료 상담 신청</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="section section-why" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PREMIUM SERVICE</span>
+        <h2 class="section-title">왜 <span>일등폐차</span> 인가요?</h2>
+        <p class="section-desc">고객 만족도 99%, 투명하고 신속한 시스템으로 보답합니다.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" id="why-card-1">
+          <div class="why-num">01</div>
+          <div class="why-icon">🛡️</div>
+          <h3>안전한 정식 허가 업체</h3>
+          <p>정식 관인 업체에서 합법적으로 처리하여 추후 법적 문제가 전혀 발생하지 않습니다.</p>
+        </div>
+        <div class="why-card" id="why-card-2">
+          <div class="why-num">02</div>
+          <div class="why-icon">💰</div>
+          <h3>투명한 최고가 보장</h3>
+          <p>불필요한 중간 마진을 제거하여 고객님께 돌아가는 폐차 보상금을 극대화했습니다.</p>
+        </div>
+        <div class="why-card" id="why-card-3">
+          <div class="why-num">03</div>
+          <div class="why-icon">⚡</div>
+          <h3>초스피드 당일 말소</h3>
+          <p>아침 상담, 오후 말소! 복잡한 서류 작업부터 말소증 발급까지 하루면 충분합니다.</p>
+        </div>
+        <div class="why-card" id="why-card-4">
+          <div class="why-num">04</div>
+          <div class="why-icon">📋</div>
+          <h3>원스톱 서류 대행</h3>
+          <p>압류, 저당, 상속 등 복잡하고 머리 아픈 행정 절차를 전문가가 직접 해결해 드립니다.</p>
+        </div>
+        <div class="why-card" id="why-card-5">
+          <div class="why-num">05</div>
+          <div class="why-icon">🚚</div>
+          <h3>전국 무료 견인 시스템</h3>
+          <p>전국 어디든 고객님이 계신 곳으로 저희가 직접 달려가 무료로 견인해 드립니다.</p>
+        </div>
+        <div class="why-card" id="why-card-6">
+          <div class="why-num">06</div>
+          <div class="why-icon">💳</div>
+          <h3>차량 인수 즉시 송금</h3>
+          <p>현장에서 차량 상태 확인 후 즉시 고객님 계좌로 매입 대금을 입금해 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="section-stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" id="stat-1">
+          <div class="stat-num" data-target="28000">0</div>
+          <div class="stat-suffix">+</div>
+          <div class="stat-label">누적 폐차 대수</div>
+        </div>
+        <div class="stat-item" id="stat-2">
+          <div class="stat-num" data-target="99">0</div>
+          <div class="stat-suffix">%</div>
+          <div class="stat-label">고객 만족도</div>
+        </div>
+        <div class="stat-item" id="stat-3">
+          <div class="stat-num" data-target="24">0</div>
+          <div class="stat-suffix">HR</div>
+          <div class="stat-label">평균 처리 시간</div>
+        </div>
+        <div class="stat-item" id="stat-4">
+          <div class="stat-num" data-target="15">0</div>
+          <div class="stat-suffix">YR</div>
+          <div class="stat-label">업계 숙련도</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section section-services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">OUR SERVICES</span>
+        <h2 class="section-title">맞춤형 폐차 솔루션</h2>
+        <p class="section-desc">차량의 종류와 상태에 따른 가장 효율적인 방법을 제시합니다.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" id="service-card-1">
+          <div class="service-tag">BASIC</div>
+          <div class="service-icon">🚘</div>
+          <h3>일반폐차</h3>
+          <p>압류나 저당이 없는 차량을 신속하게 폐차합니다. 당일 말소가 가능한 가장 빠른 방식.</p>
+          <a href="tel:07075304701" class="service-link" id="svc-link-1">자세히 보기 →</a>
+        </div>
+        <div class="service-card" id="service-card-2">
+          <div class="service-tag">SUPPORT</div>
+          <div class="service-icon">🍃</div>
+          <h3>조기폐차</h3>
+          <p>노후 경유차 말소 시 정부 보조금을 받을 수 있도록 신청 및 절차를 가이드해 드립니다.</p>
+          <a href="tel:07075304701" class="service-link" id="svc-link-2">자세히 보기 →</a>
+        </div>
+        <div class="service-card" id="service-card-3">
+          <div class="service-tag">EXPERT</div>
+          <div class="service-icon">⚖️</div>
+          <h3>차령초과 (압류폐차)</h3>
+          <p>과태료나 압류가 많아도 합법적으로 선폐차가 가능합니다. 전문팀이 안전하게 상담합니다.</p>
+          <a href="tel:07075304701" class="service-link" id="svc-link-3">자세히 보기 →</a>
+        </div>
+        <div class="service-card" id="service-card-4">
+          <div class="service-tag">LEGAL</div>
+          <div class="service-icon">📜</div>
+          <h3>상속/법인폐차</h3>
+          <p>복잡한 서류가 필요한 상속 및 법인 차량 폐차. 전문 행정사가 실수를 방지해 드립니다.</p>
+          <a href="tel:07075304701" class="service-link" id="svc-link-4">자세히 보기 →</a>
+        </div>
+        <div class="service-card" id="service-card-5">
+          <div class="service-tag">HEAVY</div>
+          <div class="service-icon">🏗️</div>
+          <h3>대형/중장비폐차</h3>
+          <p>트럭, 버스, 건설 기계 등 대형 차량 전문 장비를 보유하여 어떤 크기든 처리가 가능합니다.</p>
+          <a href="tel:07075304701" class="service-link" id="svc-link-5">자세히 보기 →</a>
+        </div>
+        <div class="service-card service-card-cta" id="service-card-6">
+          <div class="service-cta-content">
+            <div class="service-cta-icon">📞</div>
+            <h3>지금 바로 전화를 버튼만<br>누르세요!</h3>
+            <p>전문 상담원이 대기중입니다.</p>
+            <a href="tel:07075304701" class="btn-primary-sm" id="svc-cta-btn">상담 연결하기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="section section-process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">PROCESS</span>
+        <h2 class="section-title">간편 폐차 4단계</h2>
+        <p class="section-desc">복잡한 과정은 저희가 하겠습니다. 고객님은 기다리기만 하세요.</p>
+      </div>
+      <div class="process-steps">
+        <div class="process-step" id="step-1">
+          <div class="step-num">01</div>
+          <div class="step-icon">📱</div>
+          <h4>접수 및 상담</h4>
+          <p>차량번호 확인 후<br>매입 시세 안내</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" id="step-2">
+          <div class="step-num">02</div>
+          <div class="step-icon">🚛</div>
+          <h4>무료 견인 출동</h4>
+          <p>원하는 장소와 시간에<br>무료로 방문</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" id="step-3">
+          <div class="step-num">03</div>
+          <div class="step-icon">💵</div>
+          <h4>입금 및 입고</h4>
+          <p>현장에서 즉시 대금 지불 및<br>폐차장 입고</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" id="step-4">
+          <div class="step-num">04</div>
+          <div class="step-icon">✅</div>
+          <h4>말소 처리 완료</h4>
+          <p>말소증 발급 및<br>보험 해지 대행</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section-faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Q&A</span>
+        <h2 class="section-title">궁금한 점을 해결하세요</h2>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item" id="faq-1">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span class="faq-category">진행방법</span>
+            <span>정말 당일에 모든 처리가 끝나나요?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>네, 평일 오전 중 접수해 주시면 대부분의 일반 차량은 <strong>당일 말소까지 완료</strong>됩니다. 오후 늦게 접수된 경우에는 다음 날 오전 중으로 말소증이 발급됩니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-2">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span class="faq-category">비용</span>
+            <span>견인비 외에 따로 청구되는 비용이 있나요?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>아니오. 고객님께 청구되는 비용은 <strong>0원</strong>입니다. 견인, 시세 상담, 서류 처리 대행까지 모든 절차는 무료로 진행되며, 고객님은 폐차 보상금을 받기만 하시면 됩니다.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-3">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span class="faq-category">서류</span>
+            <span>차량등록증을 잃어버렸는데 어떻게 하죠?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>걱정 마세요! 차량 소유주 본인 확인만 가능하다면 저희가 <strong>무료로 재발급</strong>하여 처리해 드릴 수 있습니다. 상담 시 미리 말씀해 주세요.</p>
+          </div>
+        </div>
+
+        <div class="faq-item" id="faq-4">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span class="faq-category">보상</span>
+            <span>오래된 외제차도 폐차 가능한가요?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>네. 국산차, 외제차 상관없이 모든 차종 폐차 가능합니다. 외제차의 경우 부품 활용 가치가 높아 국산차보다 높은 시세가 형성되기도 하니 상담을 통해 견적을 확인해 보세요.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner container">
+      <div class="footer-logo">
+        <span class="logo-fast">일등</span><span class="logo-pecha">폐차</span>
+      </div>
+      <div class="footer-info">
+        <p>고객센터: <a href="tel:07075304701">070-7530-4701</a></p>
+      </div>
+      <div class="footer-links">
+      </div>
+      <p class="footer-copy">© 2026 일등폐차. All Rights Reserved.</p>
+
+    </div>
+  </footer>
+
+  <!-- ===== STICKY BOTTOM BAR ===== -->
+  <div class="sticky-bar" id="sticky-bar">
+    <div class="sticky-bar-inner container">
+      <div class="sticky-left">
+        <span class="sticky-title">📞 1분 간편 상담</span>
+        <small>번호만 남겨주시면 바로 연락드립니다</small>
+      </div>
+      <form class="sticky-form" id="sticky-consult-form" onsubmit="submitStickyConsult(event)">
+        <input type="text" id="sticky-car-input" class="sticky-input" placeholder="차량번호" maxlength="10" />
+        <input type="tel" id="sticky-phone-input" class="sticky-input" placeholder="연락처" maxlength="11" />
+        <label class="sticky-agree" id="sticky-agree-label">
+          <input type="checkbox" id="sticky-agree-checkbox" />
+          <span>개인정보동의</span>
+        </label>
+        <button type="submit" class="btn-sticky-consult" id="sticky-submit-btn">상담신청</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== PRIVACY MODAL ===== -->
+  <div class="modal-overlay" id="privacy-modal-overlay" onclick="closePrivacy()">
+    <div class="modal" id="privacy-modal" onclick="event.stopPropagation()">
+      <div class="modal-header">
+        <h3>개인정보처리방침</h3>
+        <button class="modal-close" id="modal-close-btn" onclick="closePrivacy()">✕</button>
+      </div>
+      <div class="modal-body">
+        <h4>1. 수집하는 개인정보 항목</h4>
+        <p>차량번호, 연락처(휴대전화번호)</p>
+        <h4>2. 수집 및 이용 목적</h4>
+        <p>폐차 관련 견적 상담 및 서비스 안내</p>
+        <h4>3. 보유 및 이용 기간</h4>
+        <p>목적 달성 후 즉시 파기 (최대 6개월 보관)</p>
+        <p>※ 귀하는 동의를 거부할 권리가 있으나, 거부 시 상담 서비스 이용이 제한됩니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast-msg"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
